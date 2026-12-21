@@ -1,0 +1,5 @@
+*
+!web
+!web/**
+!nginx.conf
+!cert.sh

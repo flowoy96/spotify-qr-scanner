@@ -1,0 +1,4 @@
+*.csv
+!cards/beispiel.csv
+*.pdf
+.DS_Store

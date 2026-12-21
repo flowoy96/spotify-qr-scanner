@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#15102b">
+<title>QR-Scanner</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>QR-Scanner</h1>
+  <p id="status">Spotify-QR-Code mit der Kamera scannen.</p>
+  <video id="video" playsinline muted hidden></video>
+  <button id="start">Kamera starten</button>
+  <a id="open" class="button" hidden>In Spotify öffnen</a>
+  <button id="next" hidden>Nächsten Code scannen</button>
+  <label class="button secondary">Code fotografieren
+    <input id="photo" type="file" accept="image/*" capture="environment" hidden>
+  </label>
+</main>
+<script src="jsQR.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
