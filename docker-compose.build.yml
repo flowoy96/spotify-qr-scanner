@@ -1,0 +1,4 @@
+# Nur zum Selberbauen aus dem Quellcode, zusätzlich zur docker-compose.yml.
+services:
+  qr-scanner:
+    build: .

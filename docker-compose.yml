@@ -2,7 +2,6 @@ name: spotify-qr-scanner
 services:
   qr-scanner:
     image: ghcr.io/flowoy96/spotify-qr-scanner:latest
-    build: .
     ports:
       - "8080:80"    # HTTP (z. B. hinter einem Reverse Proxy)
       - "8443:443"   # HTTPS mit selbstsigniertem Zertifikat
