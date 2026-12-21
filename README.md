@@ -29,3 +29,13 @@ uv run cards/karten.py playlist.csv -o karten.pdf
 ```
 
 Doppelseitig drucken, „an langer Kante spiegeln“, Skalierung 100 %. Eine Spalte `Jahr` in der CSV überschreibt das Datum von Spotify.
+
+## Mac-App
+
+Dasselbe als Fenster-App: CSV importieren, PDF exportieren. Bauen (benötigt Xcode, ab macOS 13):
+
+```bash
+sh macos/build.sh
+```
+
+Danach liegt `QR-Karten.app` im Ordner `macos/`.
