@@ -2,6 +2,14 @@
 
 QR-Code-Scanner für Spotify-Lieder.
 
+## Kurzanleitung
+
+1. **Playlist exportieren:** Auf [exportify.net](https://exportify.net) mit Spotify anmelden und die Playlist als CSV speichern.
+2. **Karten erzeugen:** In der Mac-App die CSV importieren und als PDF exportieren. Markierte Jahreszahlen vorher prüfen.
+3. **Drucken:** Doppelseitig, „an langer Kante spiegeln“, Skalierung 100 %. Dann entlang der Schnittmarken ausschneiden.
+4. **Scanner starten:** `docker compose up -d`
+5. **Abspielen:** Auf dem Handy `https://<IP-des-Servers>:8443` öffnen, Code scannen, fertig.
+
 ## Selbst hosten
 
 Die [docker-compose.yml](docker-compose.yml) nutzt das fertige Image (amd64 und arm64), es muss nichts gebaut werden. In Portainer: neuen Stack anlegen und den Inhalt der Datei einfügen. Ohne Portainer:
